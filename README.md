@@ -3,7 +3,7 @@ The world has passed "peak child". There were 2.03 billion children under 15 in 
 ## What stands out
 
 - **South Korea has the smallest share of children in the world,** one person in ten. In 1960 it was four in ten. Hong Kong is a whisker behind.
-- **China alone has 37 million fewer children than in 2020,** more than the fall for the whole world. Sub-Saharan Africa has 44 million more.
+- **China alone has 37 million fewer children than in 2020,** more than the fall for the whole world. Sub-Saharan Africa has 43 million more.
 - **Nigeria has one and a half times as many children as the whole European Union,** 96 million against 64 million.
 - **America now has more people over 65 than children.** In 2000 eight places in the world did. Now 59 do.
 - **In the Central African Republic almost half the people are children.** Its share is up from 40% in 1960 to 49%.
